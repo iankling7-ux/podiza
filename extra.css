@@ -1,0 +1,16 @@
+#nav,#menu{display:none}
+body.in #menu{display:flex}
+#menu svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+#menu button{color:var(--ink);border-radius:12px}
+#menu button.on{background:color-mix(in srgb,var(--v) 22%,transparent);color:var(--ink)}
+#menu span,#menu .marca,#menu .pc{display:none}
+#app summary[aria-label]{list-style:none;cursor:pointer;padding:0 8px}
+#app summary[aria-label]::-webkit-details-marker{display:none}
+.burbuja{width:fit-content;max-width:80%;margin:6px 0;padding:8px 12px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.burbuja.mia{margin-left:auto;border-color:var(--v)}
+@media(min-width:760px){
+#menu .pc{display:block}
+#menu span{display:inline;margin-left:14px;vertical-align:middle}
+#menu .marca{display:block;font-size:1.5rem;padding:0 12px 20px;color:var(--v)}
+body.in #fab{display:none}
+}
